@@ -1,0 +1,75 @@
+{
+  "generatedAt": "2026-11-24T00:00:00Z",
+  "generatedOnPlatform": "win32",
+  "projectType": "webapp",
+  "setup": [],
+  "assertions": [
+    {
+      "name": "frontend-build",
+      "kind": "process",
+      "command": "npm",
+      "args": [
+        "run",
+        "build"
+      ],
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 180
+    },
+    {
+      "name": "tests-pass",
+      "kind": "process",
+      "command": "C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker\\backend\\venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "pytest",
+        "backend\\tests",
+        "-q"
+      ],
+      "cwd": "C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker",
+      "verificationMethod": "test-results",
+      "expected": "0",
+      "timeoutSeconds": 300
+    },
+    {
+      "name": "frontend-home-200",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": [
+        "run",
+        "dev",
+        "--",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "5174",
+        "--strictPort"
+      ],
+      "cwd": ".",
+      "url": "http://127.0.0.1:5174/",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 120
+    },
+    {
+      "name": "backend-health-200",
+      "kind": "http-probe",
+      "startCommand": "C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker\\backend\\venv\\Scripts\\python.exe",
+      "startArgs": [
+        "-c",
+        "from backend.app import create_app; app=create_app(); app.run(host='127.0.0.1', port=54123, debug=False, use_reloader=False)"
+      ],
+      "cwd": "C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker",
+      "env": {
+        "DATABASE_URI": "sqlite://",
+        "FLASK_ENV": "development",
+        "FLASK_SECRET_KEY": "runtime-validation-only-secret",
+        "GEMINI_API_KEY": ""
+      },
+      "url": "http://127.0.0.1:54123/api/health",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 120
+    }
+  ]
+}

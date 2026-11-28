@@ -1,0 +1,135 @@
+{
+  "planHash": "849695187e378b03e0b4e6131fc2ba53cd7e56006a1d1885bb7dff2513259a2a",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-11-24T16:55:35.1566496Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "frontend-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E ai-academic-project-tracker@1.0.0 build\r\n\u003E vite build\r\n\r\n\u001B[36mvite v5.4.21 \u001B[32mbuilding for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 2174 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\n\u001B[2mdist/\u001B[22m\u001B[32mindex.html                 \u001B[39m\u001B[1m\u001B[2m  1.04 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   0.60 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[35massets/index-1PV7zyCV.css  \u001B[39m\u001B[1m\u001B[2m 40.46 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:   7.11 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/index-TxwY9SLA.js   \u001B[39m\u001B[1m\u001B[33m776.64 kB\u001B[39m\u001B[22m\u001B[2m \u2502 gzip: 214.46 kB\u001B[22m\r\n\u001B[33m\r\n(!) Some chunks are larger than 500 kB after minification. Consider:\r\n- Using dynamic import() to code-split the application\r\n- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks\r\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001B[39m\r\n\u001B[32m\u2713 built in 13.65s\u001B[39m\r\n",
+        "durationMs": 16169
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": ".....................                                                    [100%]\r\n============================== warnings summary ===============================\r\nbackend/tests/test_access_and_alerts.py: 8 warnings\r\nbackend/tests/test_api.py: 3 warnings\r\nbackend/tests/test_backend_deep.py: 10 warnings\r\n  C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker\\backend\\venv\\Lib\\site-packages\\flask_sqlalchemy\\query.py:30: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)\r\n    rv = self.get(ident)\r\n\r\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\r\n21 passed, 21 warnings in 17.09s\r\n",
+        "durationMs": 19324,
+        "testResults": {
+          "testFramework": "unknown",
+          "runnerDetectedFrom": "none",
+          "testsTotal": 0,
+          "testsPassed": 0,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": true
+        }
+      },
+      {
+        "name": "frontend-home-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\n\u003Chtml lang=\u0022en\u0022\u003E\n  \u003Chead\u003E\n    \u003Cscript type=\u0022module\u0022\u003Eimport { injectIntoGlobalHook } from \u0022/@react-refresh\u0022;\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () =\u003E {};\nwindow.$RefreshSig$ = () =\u003E (type) =\u003E type;\u003C/script\u003E\n\n    \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\n    \u003Clink rel=\u0022icon\u0022 type=\u0022image/svg\u002Bxml\u0022 href=\u0022data:image/svg\u002Bxml,\u003Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22\u003E\u003Ctext y=%22.9em%22 font-size=%2290%22\u003E??\u003C/text\u003E\u003C/svg\u003E\u0022 /\u003E\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022 /\u003E\n    \u003Ctitle\u003EAI-Track | Academic Project Progress \u0026 Mentorship\u003C/title\u003E\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.googleapis.com\u0022\u003E\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.gstatic.com\u0022 crossorigin\u003E\n    \u003Clink href=\u0022https://fonts.googleapis.com/css2?family=Plus\u002BJakarta\u002BSans:wght@300;400;500;600;700;800\u0026display=swap\u0022 rel=\u0022stylesheet\u0022\u003E\n  \u003C/head\u003E\n  \u003Cbody class=\u0022bg-slate-50 text-slate-900 font-[\u0027Plus_Jakarta_Sans\u0027,sans-serif] antialiased selection:bg-brand-100 selection:text-brand-900\u0022\u003E\n    \u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\n    \u003Cscript type=\u0022module\u0022 src=\u0022/src/main.jsx\u0022\u003E\u003C/script\u003E\n  \u003C/body\u003E\n\u003C/html\u003E\r\n\n--- server output ---\n\r\n\u003E ai-academic-project-tracker@1.0.0 dev\r\n\u003E vite --host 127.0.0.1 --port 5174 --strictPort\r\n\r\n\r\n  \u001B[32m\u001B[1mVITE\u001B[22m v5.4.21\u001B[39m  \u001B[2mready in \u001B[0m\u001B[1m905\u001B[22m\u001B[2m\u001B[0m ms\u001B[22m\r\n\r\n  \u001B[32m\u279C\u001B[39m  \u001B[1mLocal\u001B[22m:   \u001B[36mhttp://127.0.0.1:\u001B[1m5174\u001B[22m/\u001B[39m\r\n",
+        "durationMs": 4607
+      },
+      {
+        "name": "backend-health-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n{\u0022database\u0022:\u0022SQLite initialized\u0022,\u0022service\u0022:\u0022Academic Project Progress Tracking API\u0022,\u0022status\u0022:\u0022healthy\u0022}\n\n--- server output ---\n * Serving Flask app \u0027backend.app\u0027\r\n * Debug mode: off\r\nWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.\r\n * Running on http://127.0.0.1:54123\r\nPress CTRL\u002BC to quit\r\n127.0.0.1 - - [24/Nov/2026 22:25:35] \u0022GET /api/health HTTP/1.1\u0022 200 -\r\n",
+        "durationMs": 3857
+      }
+    ],
+    "executions": [
+      {
+        "source": "frontend-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker\\backend\\venv\\Scripts\\python.exe",
+        "args": [
+          "-m",
+          "pytest",
+          "backend\\tests",
+          "-q"
+        ],
+        "cwd": "C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "frontend-home-200",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "5174",
+          "--strictPort"
+        ],
+        "cwd": "C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "backend-health-200",
+        "resolvedExecutable": "C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker\\backend\\venv\\Scripts\\python.exe",
+        "args": [
+          "-c",
+          "from backend.app import create_app; app=create_app(); app.run(host=\u0027127.0.0.1\u0027, port=54123, debug=False, use_reloader=False)"
+        ],
+        "cwd": "C:\\Users\\HP\\OneDrive\\Documents\\AI-Academic-Project-Tracker",
+        "env": {
+          "DATABASE_URI": "sqlite://",
+          "FLASK_ENV": "development",
+          "FLASK_SECRET_KEY": "\u003Credacted\u003E",
+          "GEMINI_API_KEY": "\u003Credacted\u003E"
+        },
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}
